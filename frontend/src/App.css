@@ -1,0 +1,182 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+.login-box {
+  width: 340px;
+  margin: 100px auto;
+  background: #fff;
+  padding: 35px 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.25);
+}
+
+.login-box h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 25px;
+  font-size: 24px;
+}
+
+.login-box input {
+  width: 100%;
+  margin: 8px 0;
+  padding: 12px 14px;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.login-box input:focus {
+  border-color: #667eea;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.login-box button:hover {
+  opacity: 0.9;
+}
+
+.login-box p {
+  margin: 0;
+}
+
+.login-box p:nth-of-type(1) {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.login-box p:nth-of-type(2),
+.login-box p:nth-of-type(3) {
+  background: #f5f5f9;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #555;
+  margin-top: 6px;
+  font-family: monospace;
+}
+
+/* chat screen */
+.chat-container {
+  width: 500px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.25);
+}
+
+.chat-container h2 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.messages-box {
+  height: 320px;
+  overflow-y: auto;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 15px;
+  background: #fafafa;
+}
+
+.my-message {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  padding: 10px 14px;
+  margin: 8px;
+  border-radius: 12px 12px 2px 12px;
+  text-align: right;
+  max-width: 75%;
+  margin-left: auto;
+}
+
+.my-message strong,
+.my-message small {
+  opacity: 0.85;
+  font-size: 11px;
+}
+
+.other-message {
+  background: #ececec;
+  color: #333;
+  padding: 10px 14px;
+  margin: 8px;
+  border-radius: 12px 12px 12px 2px;
+  text-align: left;
+  max-width: 75%;
+}
+
+.other-message strong {
+  color: #764ba2;
+  font-size: 12px;
+}
+
+.other-message small {
+  color: #999;
+  font-size: 11px;
+}
+
+.my-message p,
+.other-message p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 12px 14px;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 25px;
+  outline: none;
+  font-size: 14px;
+}
+
+.input-area input:focus {
+  border-color: #667eea;
+}
+
+.input-area button {
+  padding: 10px 24px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.input-area button:hover {
+  opacity: 0.9;
+}
